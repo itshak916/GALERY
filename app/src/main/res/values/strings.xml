@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">גלריה</string>
+    <string name="no_images">לא נמצאו תמונות</string>
+    <string name="no_permission">נדרשת הרשאה לגישה לתמונות</string>
+</resources>
